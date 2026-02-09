@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  background: #1b2838;
+  color: #c7d5e0;
+  font-family: Arial, sans-serif;
+}
+
+/* Barra */
+.steam-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 25px;
+  background: #171a21;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  z-index: 100;
+}
+
+/* Izquierda */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 36px;
+}
+
+.nav-left a {
+  color: #c7d5e0;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.nav-left a:hover {
+  color: #66c0f4;
+}
+
+/* Centro */
+.nav-center input {
+  width: 280px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  background: #2a475e;
+  color: white;
+}
+
+.nav-center input::placeholder {
+  color: #8f98a0;
+}
+
+/* Derecha */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-right button {
+  background: #5c7e10;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-right button:hover {
+  background: #6fa720;
+}
+
+/* Evitar que tape contenido */
+main {
+  margin-top: 80px;
+  padding: 20px;
+}
+.nav-left a {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-left a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #66c0f4;
+  transition: width 0.3s ease;
+}
+
+.nav-left a:hover {
+  color: #66c0f4;
+}
+
+.nav-left a:hover::after {
+  width: 100%;
+}
+.nav-right button {
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-right button:hover {
+  background: #6fa720;
+  transform: translateY(-2px);
+}
+.steam-nav {
+  animation: slideDown 0.6s ease;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
